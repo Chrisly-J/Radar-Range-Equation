@@ -81,7 +81,7 @@ ylabel("R_{max}");
 
 ### Output Waveform:
 
-
+<img width="771" height="701" alt="Screenshot 2025-11-18 231823" src="https://github.com/user-attachments/assets/38dc515e-3fb5-49ce-ae56-3972f33bc209" />
 
 ---
 
